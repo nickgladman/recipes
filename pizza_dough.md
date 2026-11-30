@@ -9,33 +9,33 @@
 **2 x 13 inch pizzas**
 
 * Bread flour 12–14% protein
-375g	
+    * 375g	
 * Water (Cold, under 60°F; 68%)
-255g
+    * 255g
 * Yeast (Instant; 0.4%)
-1.5g
+    * 1.5g
 * Salt (2.5%)
-9g	
+    * 9g	
 * Sugar (2%)
-8g	
+    * 8g	
 * Olive oil (2%)
-12g
+    * 12g
 
 * Each pizza dough = 317 grams
 
 **1 x 15 inch pizza**
 * Bread flour 12–14% protein
-250g	
+    * 250g	
 * Water (Cold, under 60°F; 68%)
-170g
+    * 170g
 * Yeast (Instant; 0.4%)
-1.0g
+    * 1.0g
 * Salt (2.5%)
-6g	
+    * 6g	
 * Sugar (2%)
-5g	
+    * 5g	
 * Olive oil (2%)
-8g
+    * 8g
 
 ### Instructions (initial trial notes, not finalized)
 1. Measure out ingredients into mixing bowl. BUT HOLD BACK ON THE OLIVE OIL
