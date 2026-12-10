@@ -1,16 +1,27 @@
-Spritz Cookies
+### Spritz Cookies
 
-Source: Best Crocker Picture Cookbook (modified by family)
+**Source: Best Crocker Picture Cookbook (modified by family)**
 
 
 ### Ingredients (weight, modified by Nick)
-1 cup butter (16 tablesppons), softened
+* 1 cup butter (16 tablesppons), softened
 	* Note that high-percentage butter might need modified flour amounts)
-133 grams cup sugar
-3 egg yolks
-1 teaspoons vanilla flavoring (to taste)
-2 teaspoon almond extract (to taste)
-312 cup AP flour
+* 133 grams cup sugar
+* 3 egg yolks
+* 1 teaspoons vanilla flavoring (to taste)
+* 2 teaspoon almond extract (to taste)
+* 312 cup AP flour
+
+### Ingredients (weight, modified by Nick)
+* 2 cup butter (32 tablesppons), softened
+	* Note that high-percentage butter might need modified flour amounts)
+* 266 grams cup sugar
+* 6 egg yolks
+* 2 teaspoons vanilla flavoring (to taste)
+* 4 teaspoon almond extract (to taste)
+* 624 cup AP flour
+
+
 
 ### Ingredients (original volume
 1 cup butter (16 tablesppons), softened
@@ -21,7 +32,7 @@ Source: Best Crocker Picture Cookbook (modified by family)
 2 1/2 cup AP flour
 
 
-###Methods
+### Methods
 
 1. Preheat oven to 400 degrees F.
 
