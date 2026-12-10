@@ -12,7 +12,7 @@
 * 2 teaspoon almond extract (to taste)
 * 312 cup AP flour
 
-### Ingredients (weight, modified by Nick)
+### Double Batch Ingredients (weight, modified by Nick)
 * 2 cup butter (32 tablesppons), softened
 	* Note that high-percentage butter might need modified flour amounts)
 * 266 grams cup sugar
