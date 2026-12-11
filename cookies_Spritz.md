@@ -10,7 +10,7 @@
 * 3 egg yolks
 * 1 teaspoons vanilla flavoring (to taste)
 * 2 teaspoon almond extract (to taste)
-* 312 cup AP flour
+* 450 grams AP flour
 
 ### Double Batch Ingredients (weight, modified by Nick)
 * 2 cup butter (32 tablesppons), softened
@@ -19,7 +19,7 @@
 * 6 egg yolks
 * 2 teaspoons vanilla flavoring (to taste)
 * 4 teaspoon almond extract (to taste)
-* 624 cup AP flour
+* 900 grams AP flour
 
 
 
